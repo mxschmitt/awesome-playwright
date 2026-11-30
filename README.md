@@ -134,6 +134,7 @@
 
 ## Guides
 
+- [Cart failure feedback with intercepted requests](https://github.com/vicatnight/storefront-regression-lab/tree/1e522bb6ec866b1ef7170e3e004f64a51408a8bf/browser-observation-2026-11-30) - Python walkthrough of locally intercepted cart failures, component completion checks, and source-version limits.
 - [Currents Blog](https://currents.dev/blog/playwright) - Playwright articles written by QA professionals.
 - [Playwright Tips (videos)](https://www.youtube.com/playlist?list=PLMZDRUOi3a8NtMq3PUS5iJc2pee38rurc) - Video walkthroughs of common challenges testing and monitoring with Playwright.
 - [Playwright Weekly](https://playwrightweekly.com) - Curated aggregator of Playwright articles & news from the internet.

@@ -52,6 +52,7 @@
 - [assay](https://github.com/awss1i/assay) - Deterministic QA CLI that uses Playwright to drive every control on a local page and report where the page contradicts itself.
 - [@bgotink/playwright-coverage](https://github.com/bgotink/playwright-coverage) - Report coverage on Playwright tests using v8 coverage, without requiring any instrumentation.
 - [BrowserClaw](https://github.com/idan-rubin/browserclaw) - AI browser automation via accessibility snapshots and ref targeting, built on Playwright.
+- [catscan](https://github.com/gatalifeltd/catscan) - Matchers that read the rendered page with on-device OCR and fail on cut-off, overlapping or untranslated text, canvas included (Apple silicon Macs).
 - [eslint-plugin-playwright](https://github.com/playwright-community/eslint-plugin-playwright) - ESLint plugin for your Playwright testing needs.
 - [@global-cache/Playwright](https://github.com/vitalets/global-cache) - A key-value cache for sharing data between parallel workers and test runs.
 - [Heroshot](https://github.com/omachala/heroshot) - Documentation screenshot automation. Visual picker to define screenshots, one command to regenerate them all.

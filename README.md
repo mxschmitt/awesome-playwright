@@ -103,6 +103,7 @@
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Official Model Context Protocol server that gives LLMs browser automation via Playwright accessibility snapshots.
 - [show-your-work](https://github.com/iamumeransari/claude-show-your-work) - Claude Code plugin that plays Playwright test recordings inline in the terminal, with before/after runs side by side.
 - [Webcmd](https://github.com/agentrhq/webcmd) - CLI built on Playwright that learns a site's navigation once and compiles it into deterministic per-site commands for coding agents.
+- [Browser use Permission Layer](https://github.com/49Agents/browser-use-permission-layer) - Permission layer for agents that drive Playwright, asking a person before steps that pay, send, delete, upload or accept terms.
 
 ## Reporters
 

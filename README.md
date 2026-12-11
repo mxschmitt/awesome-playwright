@@ -103,6 +103,7 @@
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Official Model Context Protocol server that gives LLMs browser automation via Playwright accessibility snapshots.
 - [show-your-work](https://github.com/iamumeransari/claude-show-your-work) - Claude Code plugin that plays Playwright test recordings inline in the terminal, with before/after runs side by side.
 - [Webcmd](https://github.com/agentrhq/webcmd) - CLI built on Playwright that learns a site's navigation once and compiles it into deterministic per-site commands for coding agents.
+- [ThreadFox Lite](https://github.com/amflimited/threadfox-lite) - MCP server that lets AI agents read Reddit through the user's own signed-in Chrome via the Playwright Extension: subreddit rules, community search, account standing and post status, read-only.
 
 ## Reporters
 

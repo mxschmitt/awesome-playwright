@@ -91,6 +91,7 @@
 - [Figranium](https://github.com/figranium/figranium) - Build complex browser workflows visually and execute them via API. Dockerized and Playwright-based.
 - [Human Browser](https://humanbrowser.cloud) - Playwright drop-in that runs scripts on managed cloud browsers with residential IPs and device fingerprints, with an A2A + MCP endpoint.
 - [invisible_playwright](https://github.com/feder-cr/invisible_playwright) - Drop-in Playwright replacement using a patched Firefox with source-level fingerprint and anti-detection patches.
+- [Mosaic](https://mosaicbrowser.com/guides/use-playwright-with-an-anti-detect-browser) - Desktop app for Apple Silicon Macs and Windows that keeps each browser profile's fingerprint, proxy and cookies separate. On the paid plan, starting a profile through its local REST API or MCP server returns a CDP endpoint for `connectOverCDP`.
 - [playwright-captcha](https://github.com/techinz/playwright-captcha) - Automated captcha solving for Playwright, Patchright and Camoufox. Supports Cloudflare Turnstile, reCAPTCHA V2 & V3.
 
 ## AI & Agents

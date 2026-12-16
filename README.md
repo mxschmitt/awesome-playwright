@@ -134,6 +134,7 @@
 
 ## Guides
 
+- [CodeKru Playwright Compiler](https://tools.codekru.com/playwright-compiler) - Free in-browser playground that runs Playwright scripts (TypeScript, JavaScript, Java, Python) on real Chromium, with no install or sign-up.
 - [Currents Blog](https://currents.dev/blog/playwright) - Playwright articles written by QA professionals.
 - [Playwright Tips (videos)](https://www.youtube.com/playlist?list=PLMZDRUOi3a8NtMq3PUS5iJc2pee38rurc) - Video walkthroughs of common challenges testing and monitoring with Playwright.
 - [Playwright Weekly](https://playwrightweekly.com) - Curated aggregator of Playwright articles & news from the internet.

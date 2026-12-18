@@ -18,6 +18,7 @@
 
 ## Integrations
 
+- [9lives](https://github.com/Quality-Max/9lives-runner/tree/main/packages/playwright) - Share Playwright Test assertions across Chromium, Android and iOS Simulator through a TypeScript fixture. Native drivers are experimental.
 - [@appetize/Playwright](https://docs.appetize.io/testing) - Mobile tests for web or native apps on [Appetize](https://www.appetize.io)'s virtual devices using Playwright Test Runner.
 - [appwright](https://www.npmjs.com/package/appwright) - Mobile tests using Appium with Playwright Test Runner.
 - [artillery-engine-playwright](https://github.com/artilleryio/artillery/tree/main/packages/artillery-engine-playwright) - Load testing with Playwright.

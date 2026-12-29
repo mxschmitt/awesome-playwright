@@ -135,6 +135,7 @@
 ## Guides
 
 - [Currents Blog](https://currents.dev/blog/playwright) - Playwright articles written by QA professionals.
+- [Playwright sharding: measured CI observations and comparison recipe](https://github.com/IgorKoryapin/playwright-qa-skeleton/blob/main/docs/sharding-benchmark.md) - An example of measuring complete CI duration rather than only test execution, with CSV data and a reproducible comparison recipe.
 - [Playwright Tips (videos)](https://www.youtube.com/playlist?list=PLMZDRUOi3a8NtMq3PUS5iJc2pee38rurc) - Video walkthroughs of common challenges testing and monitoring with Playwright.
 - [Playwright Weekly](https://playwrightweekly.com) - Curated aggregator of Playwright articles & news from the internet.
 - [playwrightsolutions.com](https://playwrightsolutions.com) - Curated Selection of Playwright Automated Test Problems and Solutions.

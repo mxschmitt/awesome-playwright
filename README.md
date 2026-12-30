@@ -96,6 +96,7 @@
 ## AI & Agents
 
 - [agentic-playwright](https://github.com/idavidov13/agentic-playwright) - Playwright and TypeScript test scaffold with a rules file, skills and lint gates for coding agents (Claude Code, Codex, Cursor, Copilot), installed with `npm create agentic-playwright`.
+- [Autoreg](https://github.com/Ikhdev1/autoreg-agent-skill) - Declarative YAML workflow engine, agent skill, and zero-dependency MCP server for repeatable Playwright signup, onboarding, Email/SMS OTP, TOTP, and Passkey QA flows with zero-LLM ARIA self-healing.
 - [Cutaway](https://github.com/half144/cutaway) - Coding agents record polished demo videos of web flows from a JSON script, with a zooming camera, a human-paced cursor and motion blur.
 - [DemoForge](https://github.com/DixitRam/Demo-Forge) - Turns a Playwright flow file into a narrated product demo video with auto-zoom on clicks.
 - [e2e](https://github.com/e2e-inc/e2e) - End-to-end testing framework using Playwright for browser tests, with natural-language agent steps, locator assertions, and replay of verified actions.

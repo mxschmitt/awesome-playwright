@@ -80,6 +80,8 @@
 - [TestingBot](https://testingbot.com) - Connect your Playwright tests with browsers in the Cloud.
 - [Try Playwright](https://try.playwright.tech) - Interactive playground for running Playwright tests.
 
+- [BloodClot](https://github.com/z99wE/BloodClot) - Offline CLI that triages Playwright JSON reports (also JUnit, Go, Vitest) into redacted summaries, baseline diffs and CI policy gates.
+
 ## Scraping & Automation
 
 - [AntiBrow](https://github.com/antibrow/antibrow) - Patched Chromium that returns a standard Playwright BrowserContext over CDP, with fingerprints applied in the C++ layer instead of injected scripts. MIT SDKs for Python and JavaScript, plus an MCP server mode.
